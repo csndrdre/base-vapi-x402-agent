@@ -1,0 +1,28 @@
+{
+  "name": "base-vapi-x402-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Base AI Agent for Web3 due diligence & security audits using live vAPI Call x402 USDC micropayments with strict budget guardrails and BaseScan receipt verification.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "base-vapi-agent": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test ./test/agent.test.mjs",
+    "discover": "node ./src/cli.mjs discover --query security",
+    "dry-run": "node ./src/cli.mjs analyze --domain uniswap.org --wallet 0xAe2FA2aFd29b4d080BcA71D19e956931be45d136 --dry-run",
+    "live": "node ./src/cli.mjs analyze --domain uniswap.org --wallet 0xAe2FA2aFd29b4d080BcA71D19e956931be45d136 --live --max-spend-usd 0.05"
+  },
+  "keywords": [
+    "base",
+    "x402",
+    "vapi",
+    "ai-agent",
+    "usdc",
+    "micropayments",
+    "autonomous-agent"
+  ]
+}
